@@ -375,6 +375,74 @@ h1 {
   font: 400 0.68rem/1.7 var(--mono);
 }
 
+.experience {
+  padding: 6rem 0 6.5rem;
+}
+
+.experience .section-heading {
+  margin-bottom: 2rem;
+}
+
+.experience-list {
+  border-top: 1px solid var(--line);
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 0.8fr 2.2fr;
+  gap: 2.5rem;
+  padding: 1.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.experience-dates {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font: 400 0.68rem/1.6 var(--mono);
+}
+
+.experience-details h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.experience-company {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.experience-company span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.experience-description {
+  margin: 0.6rem 0 0;
+  color: #656b61;
+  font-size: 0.83rem;
+  line-height: 1.65;
+}
+
+.experience-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  margin: 1.5rem 0 0;
+  color: #656b61;
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+
+.experience-focus span {
+  color: var(--muted);
+  font: 400 0.65rem/1.9 var(--mono);
+  text-transform: uppercase;
+}
+
 .work {
   padding-top: 7rem;
   padding-bottom: 7.5rem;
@@ -754,6 +822,11 @@ h1 {
     display: none;
   }
 
+  .experience-item {
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+  }
+
   .project-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -846,6 +919,29 @@ h1 {
 
   .about-copy p {
     font-size: 0.88rem;
+  }
+
+  .experience {
+    padding: 5rem 0;
+  }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1.3rem 0;
+  }
+
+  .experience-dates {
+    margin: 0;
+  }
+
+  .experience-focus {
+    display: block;
+  }
+
+  .experience-focus span {
+    display: block;
+    margin-bottom: 0.2rem;
   }
 
   .work {
